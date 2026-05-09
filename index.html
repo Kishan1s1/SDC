@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Kishan Registration</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <main>
+      <header>
+        <h1>Kishan Registration</h1>
+
+        <p>
+          Complete the form below to enroll in the full-stack development
+          bootcamp.
+        </p>
+      </header>
+
+      <form action="/register" method="POST">
+        <div class="field-group">
+          <label for="full_name">Full Name</label>
+
+          <input
+            type="text"
+            id="full_name"
+            name="full_name"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email Address</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="phone">Phone Number</label>
+
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="course">Select Course</label>
+
+          <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="HTML & CSS">HTML & CSS</option>
+            <option value="Python">Python</option>
+            <option value="Flask">Flask</option>
+            <option value="SQL">SQL</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="enroll_date">Enrollment Date</label>
+
+          <input type="date" id="enroll_date" name="enroll_date" />
+        </div>
+
+        <div class="field-group">
+          <label for="remarks">Remarks</label>
+
+          <textarea
+            id="remarks"
+            name="remarks"
+            placeholder="Enter additional remarks"
+            rows="4"
+          ></textarea>
+        </div>
+
+        <button type="submit">Register</button>
+      </form>
+    </main>
+  </body>
+</html>
